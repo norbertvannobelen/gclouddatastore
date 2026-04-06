@@ -30,10 +30,10 @@ import (
 	"time"
 
 	pb "cloud.google.com/go/datastore/apiv1/datastorepb"
-	"github.com/norbertvannobelen/gclouddatastore/internal/testutil"
-	"github.com/norbertvannobelen/gclouddatastore/internal/uid"
 	"cloud.google.com/go/rpcreplay"
 	"github.com/google/go-cmp/cmp/cmpopts"
+	"github.com/norbertvannobelen/gclouddatastore/internal/testutil"
+	"github.com/norbertvannobelen/gclouddatastore/internal/uid"
 	"google.golang.org/api/iterator"
 	"google.golang.org/api/option"
 	"google.golang.org/grpc"
